@@ -10,6 +10,7 @@ I'm Theo, and I build things with Claude Code.
 
 | Part of the agent | List | What's on it |
 | --- | --- | --- |
+| All of it | [awesome-agent-stack](https://github.com/agent-builder-stack/awesome-agent-stack) | 38 tools in six parts, from frameworks to testing |
 | Memory | [best-ai-agent-memory-platforms](https://github.com/agent-builder-stack/best-ai-agent-memory-platforms) | 11 platforms that store what an agent learns between sessions |
 | Tool access | [best-self-hosted-mcp-gateways](https://github.com/agent-builder-stack/best-self-hosted-mcp-gateways) | 13 gateways you can host yourself that control which MCP tools an agent can use |
 
