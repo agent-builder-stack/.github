@@ -8,6 +8,8 @@ I'm Theo, and I build things with Claude Code.
 
 ## The lists
 
+For how the parts fit together, start with the guide, [how-to-build-an-ai-agent](https://github.com/agent-builder-stack/how-to-build-an-ai-agent).
+
 | Part of the agent | List | What's on it |
 | --- | --- | --- |
 | All of it | [awesome-agent-stack](https://github.com/agent-builder-stack/awesome-agent-stack) | 38 tools in six parts, from frameworks to testing |
